@@ -1,0 +1,205 @@
+.contact {
+  padding: 180px 0 210px;
+  &__inner {
+    &-title {
+      text-align: center;
+      padding-bottom: 15px;
+      margin-bottom: 50px;
+      position: relative;
+      &::before {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        content: "";
+        width: 64px;
+        height: 1px;
+        background-color: #72809d;
+        transform: translateX(-50%);
+      }
+      h6 {
+        margin-bottom: 30px;
+      }
+    }
+    &-text {
+      max-width: 770px;
+      margin: 0 auto 50px;
+      text-align: center;
+      font-family: $dmSerif;
+    }
+  }
+  &Info {
+    background: #33342e;
+    padding: 38px 30px;
+    margin-bottom: 67px;
+    &.sm {
+      margin-bottom: 77px;
+      .contact {
+        &Info {
+          &__row {
+            max-width: 750px;
+          }
+        }
+      }
+    }
+    &__row {
+      display: flex;
+      justify-content: space-between;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    &__line {
+      width: 24px;
+      height: 44px;
+      position: relative;
+      margin: 0 10px;
+      &::before {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 1px;
+        height: 100%;
+        background-color: #a9acb5;
+        content: "";
+        transform: translate(-50%, -50%) rotate(25deg);
+        opacity: 0.3;
+      }
+    }
+    a {
+      display: flex;
+      align-items: center;
+      color: $white;
+      &:hover {
+        opacity: 1;
+        color: $primary;
+      }
+      svg {
+        width: 20px;
+        height: 20px;
+        margin-right: 24px;
+      }
+    }
+  }
+  &Form {
+    max-width: 477px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    .input {
+      &__outer {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+    }
+    .check {
+      margin: 10px 0 30px;
+    }
+  }
+}
+// 930px
+@mixin contact-md-lg {
+  .contact {
+    padding: 130px 0 70px;
+    &__inner {
+      &-title {
+        margin-bottom: 30px;
+        h6 {
+          margin-bottom: 15px;
+        }
+      }
+      &-text {
+        margin-bottom: 30px;
+      }
+    }
+    &Info {
+      padding: 15px 24px;
+      &.sm {
+        padding: 30px;
+        margin-bottom: 40px;
+        .contactInfo {
+          &__row {
+            flex-wrap: nowrap;
+          }
+          &__line {
+            display: flex;
+          }
+        }
+        a {
+          width: unset;
+          margin: unset;
+        }
+      }
+      &__row {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      &__line {
+        display: none;
+      }
+      a {
+        width: 50%;
+        margin: 15px 0;
+      }
+    }
+  }
+}
+// 750px
+@mixin contact-sm-md {
+  .contact {
+    &Info {
+      padding: 30px;
+      margin-bottom: 40px;
+      &__row {
+        flex-direction: column;
+      }
+      &.sm {
+        padding: 30px;
+        .contactInfo {
+          &__row {
+            flex-wrap: wrap;
+            flex-direction: column;
+          }
+          &__line {
+            display: none;
+          }
+        }
+        a {
+          width: 100%;
+          margin: 0 0 30px 0;
+          &:last-child {
+            margin: 0;
+          }
+        }
+      }
+      a {
+        width: 100%;
+        margin: 0 0 30px 0;
+        &:last-child {
+          margin: 0;
+        }
+      }
+    }
+  }
+}
+// 650px
+@mixin contact-sm-md-extra {
+  .contact {
+  }
+}
+// 540px
+@mixin contact-xsm-sm {
+  .contact {
+    padding: 100px 0 40px;
+    &__inner {
+      &-title {
+        margin-bottom: 24px;
+      }
+      &-text {
+        margin-bottom: 30px;
+      }
+    }
+    &Item {
+      padding: 18px 0;
+    }
+  }
+}

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Kontakt</title>
+  </head>
+
+  <body>
+    <!-- header start
+    =========================================== -->
+    <header class="header" id="header">
+      <div class="auto__container">
+        <div class="header__inner">
+          <a href="index.html" class="header__inner-logo"> Muzeum Aš </a>
+          <nav class="nav" id="menu">
+            <ul class="nav__inner">
+              <li>
+                <button type="button" class="dropBtn" data-tab="#menu-1">
+                  Expozice
+                </button>
+              </li>
+              <li class="drop">
+                <button type="button" class="tabBtn" data-tab="#tab-1">
+                  Akce
+                </button>
+                <ul class="dropMenu tabEvent" id="tab-1">
+                  <li>
+                    <a href="#"> Otevírací doba </a>
+                  </li>
+                  <li>
+                    <a href="#"> Kde nás najdete </a>
+                  </li>
+                  <li>
+                    <a href="#"> Ceník </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="drop">
+                <button type="button" class="tabBtn" data-tab="#tab-2">
+                  Pro návštěvníky
+                </button>
+                <ul class="dropMenu tabEvent" id="tab-2">
+                  <li>
+                    <a href="#"> Otevírací doba </a>
+                  </li>
+                  <li>
+                    <a href="#"> Kde nás najdete </a>
+                  </li>
+                  <li>
+                    <a href="#"> Ceník </a>
+                  </li>
+                </ul>
+              </li>
+              <li class="drop">
+                <button type="button" class="tabBtn" data-tab="#tab-3">
+                  Historie
+                </button>
+                <ul class="dropMenu tabEvent" id="tab-3">
+                  <li>
+                    <a href="#"> Otevírací doba </a>
+                  </li>
+                  <li>
+                    <a href="#"> Kde nás najdete </a>
+                  </li>
+                  <li>
+                    <a href="#"> Ceník </a>
+                  </li>
+                </ul>
+              </li>
+              <li>
+                <a href="contact.html"> Kontakt </a>
+              </li>
+            </ul>
+          </nav>
+          <div class="header__inner-buttons">
+            <div class="lang">
+              <div class="lang__btn">CZ</div>
+              <div class="lang__menu">
+                <a href="#">DE</a>
+                <a href="#">EN</a>
+              </div>
+            </div>
+            <a href="#" class="button primary">
+              <svg>
+                <use xlink:href="#ticket"></use>
+              </svg>
+              Vstupenky
+            </a>
+            <div class="burger" id="menuBtn">
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="menu dropEvent" id="menu-1">
+        <div class="auto__container">
+          <div class="menu__inner">
+            <div class="menu__inner-close dropClose"></div>
+            <div class="menuContent">
+              <h6 class="sup">Stálá Expozice</h6>
+              <div class="menuContent__row">
+                <div class="menuItem">
+                  <div class="menuItem__image">
+                    <img src="./images/exposure/4.jpg" alt="" />
+                  </div>
+                  <div class="menuItem__content">
+                    <h4>
+                      Textilní <br />
+                      muzeum
+                    </h4>
+                  </div>
+                </div>
+                <div class="menuItem">
+                  <div class="menuItem__image">
+                    <img src="./images/exposure/5.jpg" alt="" />
+                  </div>
+                  <div class="menuItem__content">
+                    <h4>
+                      Národopisné <br />
+                      muzeum
+                    </h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="menuContent">
+              <h6 class="sup">Aktuální akce</h6>
+              <div class="menuContent__row">
+                <div class="menuItem">
+                  <div class="menuItem__tag">Zámeček</div>
+                  <div class="menuItem__image">
+                    <img src="./images/exposure/1.jpg" alt="" />
+                  </div>
+                  <div class="menuItem__content">
+                    <h5>
+                      Historické cukrárny
+                      <b> 15.03. - 01.09.2024 </b>
+                    </h5>
+                  </div>
+                </div>
+                <div class="menuItem">
+                  <div class="menuItem__tag">Hasičská zbrojnice</div>
+                  <div class="menuItem__image">
+                    <img src="./images/exposure/2.jpg" alt="" />
+                  </div>
+                  <div class="menuItem__content">
+                    <h5>
+                      Sedmdesátky
+                      <b> 15.03. - 01.09.2024 </b>
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- header end
+    =========================================== -->
+    <main class="main">
+      <button
+        type="button"
+        class="message modallBtn"
+        id="message"
+        data-tab="#modal-1"
+      >
+        <img src="./images/icons/message.svg" alt="" />
+      </button>
+      <!-- contact start
+    =========================================== -->
+      <section class="contact">
+        <div class="auto__container">
+          <div class="contact__inner">
+            <div class="contact__inner-title wow fadeInUp" data-wow-duration=".8s" data-wow-delay=".2s">
+              <h6 class="sup">MUZEUM AŠ</h6>
+              <h2>Kontakt</h2>
+            </div>
+            <div class="contact__inner-text wow fadeInUp" data-wow-duration=".8s" data-wow-delay=".4s">
+              <p class="big">
+                Knihovna, Muzeum a Informační centrum Aš, <br />
+                příspěvková organizace <br />
+                Hlavní 239/23 <br />
+                352 01 Aš
+              </p>
+            </div>
+            <div class="contactInfo sm wow fadeInUp" data-wow-duration=".8s" data-wow-delay=".6s">
+              <div class="contactInfo__row">
+                <a href="mailto:info@kmic.cz">
+                  <svg>
+                    <use xlink:href="#mailIcon"></use>
+                  </svg>
+                  info@kmic.cz
+                </a>
+                <div class="contactInfo__line"></div>
+                <a
+                  href="https://www.google.com/maps/place/Knihovna,+Muzeum+a+Informační+centrum+Aš,+příspěvková+organizace,+Hlavní+239+%2F23,+352+01+Aš+1,+Czechia/@50.2227164,12.1873233,17z/data=!4m6!3m5!1s0x47a0e33f7472b285:0x5d64a1823092dc38!8m2!3d50.2227164!4d12.1873233!16s%2Fg%2F11c5xvzcln"
+                >
+                  <svg>
+                    <use xlink:href="#locationIcon"></use>
+                  </svg>
+                  Kde nás najdete
+                </a>
+                <div class="contactInfo__line"></div>
+                <a href="tel:+420 704 225 584">
+                  <svg>
+                    <use xlink:href="#phoneIcon"></use>
+                  </svg>
+                  +420 704 225 584
+                </a>
+              </div>
+            </div>
+            <form class="contactForm wow fadeInUp" data-wow-duration=".8s" data-wow-delay=".7s">
+              <label class="input__outer">
+                <p class="sm">Jméno a příjmení</p>
+                <div class="input">
+                  <input type="text" />
+                  <span>
+                    <img src="./images/icons/contact/user.svg" alt="" />
+                  </span>
+                </div>
+              </label>
+              <label class="input__outer">
+                <p class="sm">E-mail</p>
+                <div class="input">
+                  <input type="email" />
+                  <span>
+                    <img src="./images/icons/contact/mail.svg" alt="" />
+                  </span>
+                </div>
+              </label>
+              <label class="input__outer">
+                <p class="sm">Telefon</p>
+                <div class="input">
+                  <input type="tel" />
+                  <span>
+                    <img src="./images/icons/contact/phone.svg" alt="" />
+                  </span>
+                </div>
+              </label>
+              <label class="input__outer">
+                <p class="sm light">Text zprávy</p>
+                <div class="input">
+                  <textarea name="" id="" rows="5"></textarea>
+                </div>
+              </label>
+              <label class="check">
+                <div class="check__box">
+                  <input type="checkbox" />
+                  <span>
+                    <img src="./images/icons/check.svg" alt="" />
+                  </span>
+                </div>
+                <p class="sm">Label</p>
+              </label>
+              <button type="submit" class="button primary">
+                Odeslat dotaz
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- contact end
+  =========================================== -->
+      <!-- footer start
+    =========================================== -->
+      <footer class="footer" id="footer">
+        <div class="auto__container">
+          <div class="footer__inner">
+            <div class="footer__inner-side">
+              <div class="footer__inner-logo">Muzeum Aš</div>
+              <p>© 2024 Město Aš, Vyrobila Media Solution</p>
+            </div>
+            <div class="footer__inner-social">
+              <a href="#">
+                <svg>
+                  <use xlink:href="#facebook"></use>
+                </svg>
+              </a>
+              <a href="#">
+                <svg>
+                  <use xlink:href="#twitter"></use>
+                </svg>
+              </a>
+              <a href="#">
+                <svg>
+                  <use xlink:href="#instagram"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </footer>
+      <!-- footer end
+    =========================================== -->
+      <div class="modall" id="modal-1">
+        <div class="modall__inner">
+          <div class="modallClose" data-modal="modal-1"></div>
+          <form class="contactForm">
+            <label class="input__outer">
+              <p class="sm">Jméno a příjmení</p>
+              <div class="input">
+                <input type="text" />
+                <span>
+                  <img src="./images/icons/contact/user.svg" alt="" />
+                </span>
+              </div>
+            </label>
+            <label class="input__outer">
+              <p class="sm">E-mail</p>
+              <div class="input">
+                <input type="email" />
+                <span>
+                  <img src="./images/icons/contact/mail.svg" alt="" />
+                </span>
+              </div>
+            </label>
+            <label class="input__outer">
+              <p class="sm">Telefon</p>
+              <div class="input">
+                <input type="tel" />
+                <span>
+                  <img src="./images/icons/contact/phone.svg" alt="" />
+                </span>
+              </div>
+            </label>
+            <label class="input__outer">
+              <p class="sm light">Text zprávy</p>
+              <div class="input">
+                <textarea name="" id="" rows="5"></textarea>
+              </div>
+            </label>
+            <label class="check">
+              <div class="check__box">
+                <input type="checkbox" />
+                <span>
+                  <img src="./images/icons/check.svg" alt="" />
+                </span>
+              </div>
+              <p class="sm">Label</p>
+            </label>
+            <button type="submit" class="button primary">Odeslat dotaz</button>
+          </form>
+        </div>
+      </div>
+    </main>
+
+    <!-- Sprites
+    =========================================== -->
+    <!-- <svg>
+      <use xlink:href="#voice"></use>
+    </svg> -->
+    <svg style="display: none">
+      <symbol id="locationIcon" viewBox="0 0 20 25" fill="none">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M8.125 9.37437C8.125 8.34062 8.96625 7.49937 10 7.49937C11.0338 7.49937 11.875 8.34062 11.875 9.37437C11.875 10.4081 11.0338 11.2494 10 11.2494C8.96625 11.2494 8.125 10.4081 8.125 9.37437ZM5.625 9.37437C5.625 11.7869 7.5875 13.7494 10 13.7494C12.4125 13.7494 14.375 11.7869 14.375 9.37437C14.375 6.96187 12.4125 4.99937 10 4.99937C7.5875 4.99937 5.625 6.96187 5.625 9.37437ZM2.5 9.9025C2.5 5.82125 5.86375 2.5 10 2.5C14.1363 2.5 17.5 5.82125 17.5 9.9025C17.5 14.5188 12.0938 20.0775 10 22.0575C7.90625 20.0775 2.5 14.5188 2.5 9.9025ZM0 9.9025C0 16.7463 8.81125 24.3763 9.18625 24.6975C9.42125 24.8988 9.71 25 10 25C10.29 25 10.5788 24.8988 10.8138 24.6975C11.1888 24.3763 20 16.7463 20 9.9025C20 4.44125 15.5138 0 10 0C4.48625 0 0 4.44125 0 9.9025Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="phoneIcon" viewBox="0 0 20 20" fill="none">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M4.6 2C3.166 2 2 3.166 2 4.6C2 11.988 8.011 18 15.4 18C16.833 18 18 16.834 18 15.4C18 15.289 17.993 15.18 17.979 15.072L13.359 14.012C13.267 14.188 13.166 14.379 13.074 14.557C12.618 15.427 12.288 16.059 11.446 15.72C8.14 14.56 5.441 11.86 4.266 8.514C3.909 7.729 4.589 7.373 5.451 6.923C5.626 6.831 5.815 6.732 5.988 6.642L4.928 2.021C4.817 2.007 4.709 2 4.6 2M15.4 20C6.908 20 0 13.092 0 4.6C0 2.063 2.063 0 4.6 0C4.86 0 5.117 0.022 5.366 0.065C5.609 0.104 5.853 0.166 6.091 0.248C6.416 0.361 6.661 0.634 6.738 0.97L8.107 6.934C8.183 7.262 8.088 7.606 7.854 7.85C7.718 7.992 7.715 7.995 6.475 8.644C7.479 10.818 9.224 12.557 11.354 13.527C12.004 12.286 12.008 12.282 12.15 12.146C12.394 11.912 12.74 11.821 13.066 11.893L19.031 13.262C19.366 13.339 19.639 13.583 19.751 13.908C19.833 14.144 19.895 14.388 19.936 14.639C19.978 14.886 20 15.142 20 15.4C20 17.937 17.936 20 15.4 20"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="mailIcon" viewBox="0 0 20 16" fill="none">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M17 14H3C2.449 14 2 13.552 2 13V3.25L9.4 8.8C9.578 8.934 9.789 9 10 9C10.211 9 10.422 8.934 10.6 8.8L18 3.25V13C18 13.552 17.551 14 17 14V14ZM16.333 2L10 6.75L3.667 2H16.333ZM17 0H3C1.346 0 0 1.346 0 3V13C0 14.654 1.346 16 3 16H17C18.654 16 20 14.654 20 13V3C20 1.346 18.654 0 17 0V0Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="ticket" viewBox="0 0 12 16">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M11 2C11 1.44772 10.5523 1 10 1H2C1.44772 1 1 1.44772 1 2V13.7797C1 14.227 1.54238 14.4493 1.85624 14.1306L6 9.92308L10.1438 14.1306C10.4576 14.4493 11 14.227 11 13.7797V2Z"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linejoin="round"
+          fill="transparent"
+        />
+      </symbol>
+      <symbol id="arrow-right" viewBox="0 0 27 6">
+        <path
+          d="M0 4.5H24L19 1"
+          stroke="currentColor"
+          stroke-width="1.5"
+          fill="none"
+        />
+      </symbol>
+      <symbol id="chevron-left" viewBox="0 0 24 24">
+        <path
+          fill-rule="evenodd"
+          clip-rule="evenodd"
+          d="M16.4454 20.2869C16.8359 19.8964 16.8359 19.2633 16.4454 18.8727L9.993 12.4204L16.4454 5.96799C16.8359 5.57749 16.8359 4.94429 16.4454 4.55379C16.0549 4.16329 15.4217 4.16329 15.0312 4.55379L7.87169 11.7133C7.48119 12.1038 7.48119 12.737 7.87169 13.1275L15.0312 20.2869C15.4217 20.6775 16.0549 20.6775 16.4454 20.2869ZM8.57879 12.4204L9.28589 13.1275L9.993 12.4204L9.28589 11.7133L8.57879 12.4204Z"
+          fill="currentColor"
+        />
+      </symbol>
+      <symbol id="facebook" viewBox="0 0 24 24">
+        <g>
+          <path
+            d="M21 0H3C1.3455 0 0 1.3455 0 3V21C0 22.6545 1.3455 24 3 24H12V15.75H9V12H12V9C12 6.5145 14.0145 4.5 16.5 4.5H19.5V8.25H18C17.172 8.25 16.5 8.172 16.5 9V12H20.25L18.75 15.75H16.5V24H21C22.6545 24 24 22.6545 24 21V3C24 1.3455 22.6545 0 21 0Z"
+            fill="currentColor"
+          />
+        </g>
+      </symbol>
+      <symbol id="instagram" viewBox="0 0 24 24">
+        <g>
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M23.3765 4.14449C23.6719 4.90416 23.8781 5.78085 23.9343 7.05607C23.9906 8.33604 23.9953 8.7439 23.9953 12.0023C23.9953 15.2608 23.9812 15.6686 23.925 16.9486C23.8688 18.2238 23.6624 19.096 23.3672 19.8602C22.7436 21.4729 21.4684 22.7482 19.8554 23.3718C19.0959 23.6672 18.2192 23.8734 16.944 23.9296C15.6641 23.986 15.2562 23.9999 11.9978 23.9999C8.73931 23.9999 8.33127 23.986 7.05148 23.9296C5.77609 23.8734 4.90415 23.6672 4.13991 23.3718C3.34288 23.0718 2.61617 22.5982 2.01602 21.9887C1.40653 21.3885 0.933104 20.6666 0.628357 19.8602C0.332951 19.1005 0.126551 18.2238 0.0703257 16.9486C0.0141018 15.6686 0 15.2608 0 12.0023C0 8.7439 0.0141018 8.33604 0.0750877 7.0513C0.131312 5.77609 0.337529 4.90416 0.632936 4.13991C0.933104 3.34288 1.40653 2.61617 2.01602 2.01602C2.61617 1.40176 3.33812 0.932922 4.14467 0.628174C4.90415 0.332951 5.78085 0.126551 7.05606 0.0703262C8.33603 0.0141019 8.74389 0 12.0023 0C15.2608 0 15.6686 0.0141019 16.9534 0.0750879C18.2286 0.131312 19.1007 0.337529 19.8648 0.632936C20.6618 0.932921 21.3885 1.40652 21.9887 2.01602C22.6029 2.61617 23.0718 3.33812 23.3765 4.14449ZM21.3605 19.0819C21.5246 18.6599 21.7215 18.027 21.7731 16.8549C21.8293 15.589 21.8434 15.2139 21.8434 12.0117C21.8434 8.80946 21.8293 8.42981 21.7731 7.16394C21.7215 5.99641 21.5246 5.3589 21.3605 4.93694C21.1682 4.41645 20.8634 3.94761 20.4649 3.55843C20.0805 3.15992 19.6069 2.85517 19.0866 2.66306C18.6646 2.49896 18.0317 2.30209 16.8596 2.25044C15.5983 2.19422 15.2187 2.18011 12.0117 2.18011C8.80964 2.18011 8.4298 2.19422 7.16393 2.25044C5.99659 2.30209 5.35889 2.49896 4.93694 2.66306C4.41645 2.85517 3.94761 3.15992 3.55862 3.55843C3.15534 3.94303 2.85059 4.41645 2.6583 4.93694C2.4942 5.3589 2.29733 5.99183 2.24586 7.16394C2.18945 8.42505 2.17554 8.80946 2.17554 12.0117C2.17554 15.2139 2.18945 15.5937 2.24586 16.8596C2.29733 18.027 2.4942 18.6647 2.6583 19.0866C2.85059 19.6069 3.15534 20.0758 3.55386 20.4649C3.93827 20.8634 4.41187 21.1682 4.93217 21.3605C5.35413 21.5246 5.98707 21.7215 7.15917 21.7729C8.42046 21.8293 8.80486 21.8433 12.0071 21.8433C15.2093 21.8433 15.589 21.8293 16.8548 21.7729C18.0224 21.7215 18.6599 21.5246 19.0818 21.3605C20.1274 20.9572 20.9572 20.1274 21.3605 19.0819Z"
+            fill="currentColor"
+          />
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M5.83691 12.0022C5.83691 8.59832 8.5985 5.83691 12.0021 5.83691C15.406 5.83691 18.1674 8.59832 18.1674 12.0022C18.1674 15.406 15.406 18.1674 12.0021 18.1674C8.5985 18.1674 5.83691 15.406 5.83691 12.0022ZM8.00292 12.0022C8.00292 14.2105 9.79404 16.0014 12.0021 16.0014C14.2105 16.0014 16.0014 14.2105 16.0014 12.0022C16.0014 9.79386 14.2105 8.00293 12.0021 8.00293C9.79404 8.00293 8.00292 9.79386 8.00292 12.0022Z"
+            fill="currentColor"
+          />
+          <path
+            d="M19.851 5.59312C19.851 6.38795 19.2065 7.03243 18.4115 7.03243C17.6167 7.03243 16.9722 6.38795 16.9722 5.59312C16.9722 4.7981 17.6167 4.15381 18.4115 4.15381C19.2065 4.15381 19.851 4.7981 19.851 5.59312Z"
+            fill="currentColor"
+          />
+        </g>
+      </symbol>
+      <symbol id="twitter" viewBox="0 0 24 24">
+        <g>
+          <path
+            d="M24.0028 4.5585C23.1103 4.95 22.1592 5.2095 21.1677 5.3355C22.1877 4.7265 22.9662 3.7695 23.3323 2.616C22.3812 3.183 21.3312 3.5835 20.2122 3.807C19.3091 2.8455 18.0221 2.25 16.618 2.25C13.8939 2.25 11.7009 4.461 11.7009 7.1715C11.7009 7.5615 11.7339 7.9365 11.8149 8.2935C7.72422 8.094 4.1046 6.1335 1.67301 3.147C1.2485 3.8835 0.999488 4.7265 0.999488 5.634C0.999488 7.338 1.87702 8.8485 3.18506 9.723C2.39454 9.708 1.61901 9.4785 0.961986 9.117C0.961986 9.132 0.961986 9.1515 0.961986 9.171C0.961986 11.562 2.66755 13.548 4.90412 14.0055C4.50361 14.115 4.06709 14.1675 3.61408 14.1675C3.29907 14.1675 2.98106 14.1495 2.68255 14.0835C3.32007 16.032 5.12913 17.4645 7.28021 17.511C5.60615 18.8205 3.48057 19.6095 1.17949 19.6095C0.77598 19.6095 0.388967 19.5915 0.00195312 19.542C2.18153 20.9475 4.76462 21.75 7.55021 21.75C16.6045 21.75 21.5547 14.25 21.5547 7.749C21.5547 7.5315 21.5472 7.3215 21.5367 7.113C22.5132 6.42 23.3338 5.5545 24.0028 4.5585Z"
+            fill="currentColor"
+          />
+        </g>
+      </symbol>
+    </svg>
+    <!-- js
+    =========================================== -->
+    <script src="./js/jquery.js"></script>
+    <script src="./js/slick.min.js"></script>
+    <script src="./js/wow.js"></script>
+    <script src="./js/main.js"></script>
+    <script src="./js/modals.js"></script>
+    <script src="./js/dropMenu.js"></script>
+  </body>
+</html>

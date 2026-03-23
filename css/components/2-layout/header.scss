@@ -1,0 +1,82 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+  transition: 0.3s ease;
+  &.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    animation-name: sticky;
+    animation-duration: 0.4s;
+    box-shadow: 0px 4px 4px 0px #00000021;
+    background-color: $main;
+    .dropMenu {
+      background-color: $main;
+    }
+  }
+  &.active {
+    background-color: $main;
+  }
+  &__inner {
+    padding: 28px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    &-logo {
+      font-family: $dmSerif;
+      font-weight: 400;
+      font-size: 25px;
+      line-height: 34px;
+      letter-spacing: -0.527778px;
+      color: $white;
+      width: 191px;
+      &:hover {
+        opacity: 1;
+        color: $primary;
+      }
+    }
+    &-buttons {
+      display: flex;
+      align-items: center;
+    }
+  }
+}
+// 1024px
+@mixin header-lg-xlg {
+  .header {
+    background-color: $main;
+    &__inner {
+      padding: 13px 0;
+      &-logo {
+        width: unset;
+        font-size: 22px;
+      }
+      &-buttons {
+        .button {
+          display: none;
+        }
+      }
+    }
+  }
+}
+// 540px
+@mixin header-xsm-sm {
+  .header {
+    &__inner {
+    }
+  }
+}
+@keyframes sticky {
+  0% {
+    top: -60px;
+    opacity: 0;
+  }
+  100% {
+    top: 0;
+    opacity: 1;
+  }
+}

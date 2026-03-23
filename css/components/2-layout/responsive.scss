@@ -1,0 +1,289 @@
+// 1450px
+@include xxxxlg-xxxxxlg {
+  // @include hero-xxxxlg-xxxxxlg;
+}
+// 1380px
+@include xxxlg-xxxxlg {
+  h1 {
+    font-size: 100px;
+  }
+  h2 {
+    font-size: 55px;
+  }
+  h3 {
+    font-size: 40px;
+    &.ex {
+      font-size: 80px;
+    }
+  }
+  h4 {
+    font-size: 24px;
+  }
+  h5 {
+    font-size: 22px;
+  }
+  p {
+    &.xlg {
+      font-size: 28px;
+      line-height: 125%;
+    }
+    &.lg {
+      font-size: 22px;
+      line-height: 170%;
+    }
+  }
+  .title {
+    font-size: 160px;
+    line-height: 100%;
+  }
+  @include hero-xxxlg-xxxxlg;
+  @include expo-xxxlg-xxxxlg;
+}
+// 1250px
+@include xlg-xxlg-extra {
+  h1 {
+    font-size: 90px;
+    letter-spacing: -1px;
+  }
+  @include hero-xlg-xxlg-extra;
+}
+// 1180px
+@include xlg-xxlg {
+  .auto__container {
+    padding: 0 30px;
+  }
+  h1 {
+    font-size: 70px;
+  }
+  h2 {
+    font-size: 45px;
+  }
+  h3 {
+    font-size: 35px;
+    &.ex {
+      font-size: 70px;
+    }
+  }
+  p {
+    &.xlg {
+      font-size: 24px;
+    }
+    &.lg {
+      font-size: 20px;
+    }
+  }
+  .message {
+    right: 20px;
+  }
+  .video {
+    &__play {
+      span {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  }
+  @include hero-xlg-xxlg;
+  @include about-xlg-xxlg;
+  @include banner-xlg-xxlg;
+  @include count-xlg-xxlg;
+  @include reference-xlg-xxlg;
+  @include join-xlg-xxlg;
+  @include gallery-xlg-xxlg;
+}
+// 1024px
+@include lg-xlg {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+  h3 {
+    &.ex {
+      font-size: 60px;
+    }
+  }
+  .message {
+    width: 54px;
+    height: 54px;
+    right: 12px;
+    bottom: 12px;
+    img {
+      width: 45%;
+    }
+  }
+  .button {
+    &.big {
+      padding: 13px 30px;
+      border-radius: 24px;
+    }
+  }
+  @include header-lg-xlg;
+  @include nav-lg-xlg;
+  @include hero-lg-xlg;
+}
+// 930px
+@include md-lg {
+  h2 {
+    font-size: 35px;
+  }
+  h3 {
+    font-size: 30px;
+    &.ex {
+      font-size: 50px;
+    }
+  }
+  h4 {
+    font-size: 22px;
+  }
+  h5 {
+    font-size: 20px;
+  }
+  p {
+    &.xlg {
+      font-size: 22px;
+    }
+  }
+  .title {
+    font-size: 110px;
+  }
+  .video {
+    &__play {
+      span {
+        width: 70px;
+        height: 70px;
+      }
+    }
+  }
+  @include hero-md-lg;
+  @include expo-md-lg;
+  @include banner-md-lg;
+  @include count-md-lg;
+  @include join-md-lg;
+  @include info-md-lg;
+  @include article-md-lg;
+  @include visitors-md-lg;
+  @include offer-md-lg;
+  @include gallery-md-lg;
+  @include faq-md-lg;
+  @include contact-md-lg;
+  @include cast-md-lg;
+  @include footer-md-lg;
+}
+// 750px
+@include sm-md {
+  .auto__container {
+    padding: 0 20px;
+  }
+  h1 {
+    font-size: 50px;
+    letter-spacing: 0;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  h3 {
+    font-size: 25px;
+    &.ex {
+      font-size: 45px;
+    }
+  }
+  h4 {
+    font-size: 20px;
+  }
+  h5 {
+    font-size: 18px;
+  }
+  h6 {
+    font-size: 14px;
+    line-height: 20px;
+    &.sup {
+      letter-spacing: 1px;
+    }
+  }
+  p {
+    &.xlg {
+      font-size: 20px;
+    }
+    &.lg {
+      font-size: 18px;
+    }
+    &.big {
+      font-size: 16px;
+      line-height: 28px;
+    }
+  }
+  body {
+    font-size: 14px;
+    line-height: 24px;
+  }
+  .button {
+    &.big {
+      font-size: 14px;
+      line-height: 20px;
+      padding: 12px 24px;
+      border-radius: 24px;
+    }
+  }
+  @include hero-sm-md;
+  @include about-sm-md;
+  @include expo-sm-md;
+  @include count-sm-md;
+  @include reference-sm-md;
+  @include info-sm-md;
+  @include offer-sm-md;
+  @include gallery-sm-md;
+  @include contact-sm-md;
+  @include cast-sm-md;
+  @include footer-sm-md;
+}
+// 650px
+@include sm-md-extra {
+  .video {
+    min-height: 230px;
+    &__play {
+      span {
+        width: 50px;
+        height: 50px;
+      }
+    }
+  }
+  @include hero-sm-md-extra;
+  @include banner-sm-md-extra;
+}
+// 540px
+@include xsm-sm {
+  h2 {
+    font-size: 25px;
+  }
+  h3 {
+    font-size: 22px;
+    &.ex {
+      font-size: 35px;
+    }
+  }
+  .title {
+    font-size: 70px;
+  }
+  .message {
+    &.sticky {
+      bottom: 122px;
+    }
+  }
+  @include header-xsm-sm;
+  @include nav-xsm-sm;
+  @include hero-xsm-sm;
+  @include expo-xsm-sm;
+  @include article-xsm-sm;
+  @include visitors-xsm-sm;
+  @include gallery-xsm-sm;
+  @include faq-xsm-sm;
+  @include contact-xsm-sm;
+  @include cast-xsm-sm;
+}
+// 440px
+@include xxsm-xsm {
+  @include hero-xxsm-xsm;
+}
+// 390px
+@include xxxsm-xxsm {
+  // @include hero-xxxsm-xxsm;
+}
